@@ -1,0 +1,74 @@
+/* Content Styles (only affects elements below header) */
+body > h2 {
+    color: #123458;
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 28px;
+    padding-top: 20px; /* Space below header */
+}
+
+/* Form specific styles */
+body > form {
+    background-color: #D4C9BE;
+    max-width: 550px;
+    margin: 20px auto 40px; /* Added bottom margin above footer */
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(18, 52, 88, 0.15);
+    transition: all 0.3s ease-in-out;
+}
+
+/* Target only labels within the main form */
+body > form label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    color: #123458;
+    font-weight: 600;
+}
+
+/* Target only inputs and selects within the main form */
+body > form input,
+body > form select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    background-color: #fff;
+    box-sizing: border-box;
+}
+
+/* Specific style for submit button in form */
+body > form input[type="submit"] {
+    background-color: #123458;
+    color: #fff;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    margin-top: 25px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+body > form input[type="submit"]:hover {
+    background-color: #0e2e4b;
+}
+
+/* General body styles that don't affect header/footer */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #F1EFEC;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Ensure main content grows to push footer down */
+body > :not(#header-placeholder):not(#footer-placeholder) {
+    flex: 1;
+}

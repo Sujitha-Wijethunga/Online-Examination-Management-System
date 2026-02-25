@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="ISO-8859-1">
+<title>Insert title here</title>
+
+<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>eExams Footer</title>
+    <!-- FontAwesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="footer3.css">
+</head>
+<body>
+
+<footer class="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col about-col">
+                        <div class="footer-logo">
+                            <i class="fas fa-graduation-cap"></i>
+                            <span>e<span class="highlight">Exams</span></span>
+                        </div>
+                        <p class="footer-about">eExams is a comprehensive online examination management system designed to simplify the process of creating, managing, and evaluating exams for educational institutions.</p>
+                        <div class="social-links">
+                            <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                    
+                    <div class="footer-col">
+                        <h3 class="footer-heading">Quick Links</h3>
+                        <ul class="footer-links">
+                            <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                            <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                            <li><a href="features.html"><i class="fas fa-chevron-right"></i> Features</a></li>
+                            <li><a href="pricing.html"><i class="fas fa-chevron-right"></i> Pricing</a></li>
+                            <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact Us</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-col">
+                        <h3 class="footer-heading">Student Resources</h3>
+                        <ul class="footer-links">
+                            <li><a href="tutorials.html"><i class="fas fa-chevron-right"></i> Tutorials</a></li>
+                            <li><a href="faq.html"><i class="fas fa-chevron-right"></i> FAQs</a></li>
+                            <li><a href="study-resources.html"><i class="fas fa-chevron-right"></i> Study Resources</a></li>
+                            <li><a href="practice-tests.html"><i class="fas fa-chevron-right"></i> Practice Tests</a></li>
+                            <li><a href="support.html"><i class="fas fa-chevron-right"></i> Student Support</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-col contact-col">
+                        <h3 class="footer-heading">Contact Us</h3>
+                        <ul class="contact-info">
+                            <li><i class="fas fa-map-marker-alt"></i> Education City</li>
+                            <li><i class="fas fa-phone-alt"></i> +94 765678999</li>
+                            <li><i class="fas fa-envelope"></i> support@eexams.edu</li>
+                            <li><i class="fas fa-clock"></i> Mon-Fri: 9:00 AM - 5:00 PM</li>
+                        </ul>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+       
+        
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-content">
+                    <div class="copyright">
+                        <p>&copy; 2025 eExams. All Rights Reserved.</p>
+                    </div>
+                    <div class="footer-bottom-links">
+                        <a href="privacy.html">Privacy Policy</a>
+                        <a href="terms.html">Terms of Service</a>
+                        <a href="cookies.html">Cookie Policy</a>
+                        <a href="sitemap.html">Sitemap</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-scroll-top">
+            <button id="scrollToTop" title="Back to top"><i class="fas fa-arrow-up"></i></button>
+        </div>
+    </footer>
+    <!-- Footer End -->
+
+    <script>
+        // Scroll to top functionality
+        const scrollBtn = document.getElementById('scrollToTop');
+        
+        window.addEventListener('scroll', function() {
+            if (window.pageYOffset > 300) {
+                scrollBtn.classList.add('show');
+            } else {
+                scrollBtn.classList.remove('show');
+            }
+        });
+        
+        scrollBtn.addEventListener('click', function() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+    </script>
+</body>
+
+</body>
+</html>

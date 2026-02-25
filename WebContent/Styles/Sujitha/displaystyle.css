@@ -1,0 +1,133 @@
+/* Body Styling */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #F1EFEC;
+    padding: 40px;
+    margin: 0;
+    color: #123458;
+}
+
+/* Header Styling */
+header {
+    background-color: #123458;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    font-size: 2.5em;
+    margin: 0;
+}
+
+/* Footer Styling */
+footer {
+    background-color: #123458;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    margin-top: 40px;
+    box-shadow: 0 -4px 6px rgba(0, 0, 0, 0.1);
+}
+
+footer p {
+    font-size: 1em;
+    margin: 0;
+}
+
+/* Heading Style for content */
+h2 {
+    text-align: center;
+    color: #123458;
+    font-size: 2.5em;
+    margin-bottom: 30px;
+    font-weight: bold;
+}
+
+/* Table Styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Table Borders - Black Lines */
+th, td {
+    border: 1px solid #000000; /* Black border lines */
+}
+
+/* Table Headers */
+th {
+    background-color: #123458;
+    color: white;
+    padding: 12px;
+    font-size: 1em;
+    text-transform: uppercase;
+}
+
+/* Table Data Cells */
+td {
+    padding: 12px;
+    text-align: center;
+    color: #123458;
+    font-weight: 500;
+}
+
+/* Row Backgrounds */
+tr:nth-child(even) {
+    background-color: #D4C9BE;
+}
+
+tr:nth-child(odd) {
+    background-color: #F1EFEC;
+}
+
+tr:hover {
+    background-color: #e8dfd5;
+}
+
+/* Buttons */
+td a button,
+form button {
+    padding: 8px 15px;
+    font-size: 0.9em;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 2px;
+    transition: background-color 0.3s ease;
+}
+
+/* Update Button */
+td a button {
+    background-color: #123458;
+    color: white;
+}
+
+td a button:hover {
+    background-color: #0a2c40;
+}
+
+/* Delete Button */
+form button {
+    background-color: #D4C9BE;
+    color: #123458;
+}
+
+form button:hover {
+    background-color: #bcb0a3;
+}
+
+/* Inline form */
+form {
+    display: inline;
+}
+
+/* Media Queries for Responsive Design */
+@media screen and (max-width: 768px) {
+    table {
+        width: 100%;
+        font-size: 0

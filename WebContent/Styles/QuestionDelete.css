@@ -1,0 +1,145 @@
+@charset "ISO-8859-1";
+
+body {
+    background: linear-gradient(135deg, rgba(26, 95, 122, 0.05) 0%, rgba(44, 115, 210, 0.05) 100%);
+    min-height: 100vh;
+}
+
+.content-container {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+/* Delete Form Container */
+.delete-form-container {
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    padding: 2rem;
+    border: 2px solid rgba(210, 60, 60, 0.15);
+}
+
+/* Form Header */
+.form-header {
+    text-align: center;
+    margin-bottom: 2rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 2px solid rgba(210, 60, 60, 0.15);
+}
+
+.warning-icon {
+    font-size: 3rem;
+    color: #d23c3c;
+    margin-bottom: 1rem;
+}
+
+.form-header h1 {
+    color: #d23c3c;
+    font-size: 2rem;
+    font-weight: 700;
+    margin: 0.5rem 0;
+    font-family: 'Quicksand', sans-serif;
+}
+
+.warning-text {
+    color: #666;
+    font-size: 1.1rem;
+    margin: 0;
+}
+
+/* Form Groups */
+.form-group {
+    margin-bottom: 1.5rem;
+    max-width: 700px;
+}
+
+.form-group label {
+    display: block;
+    color: #444;
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 2px solid #e1e1e1;
+    border-radius: 8px;
+    font-size: 1rem;
+    color: #666;
+    background-color: #f8f9fa;
+    font-family: inherit;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+/* Form Actions */
+.form-actions {
+    display: flex;
+    gap: 1rem;
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    border-top: 2px solid rgba(210, 60, 60, 0.15);
+}
+
+.cancel-btn,
+.delete-btn {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.875rem;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    border: none;
+}
+
+.cancel-btn {
+    background-color: #f8f9fa;
+    color: #666;
+    border: 2px solid #e1e1e1;
+}
+
+.delete-btn {
+    background-color: #d23c3c;
+    color: white;
+}
+
+.cancel-btn:hover {
+    background-color: #e9ecef;
+    border-color: #dee2e6;
+}
+
+.delete-btn:hover {
+    background-color: #c82333;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .content-container {
+        margin: 1rem auto;
+    }
+
+    .delete-form-container {
+        padding: 1.5rem;
+    }
+
+    .form-actions {
+        flex-direction: column;
+    }
+
+    .cancel-btn,
+    .delete-btn {
+        width: 100%;
+    }
+}

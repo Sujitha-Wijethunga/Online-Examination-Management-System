@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="ISO-8859-1">
+<title>Insert title here</title>
+ <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>eExams - Online Examination Management System</title>
+    <!-- FontAwesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="header3.css">
+</head>
+<body>
+
+<header class="header">
+        <div class="container">
+            <div class="logo-container">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span>e<span class="highlight">Exams</span></span>
+                </a>
+            </div>
+            
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li class="nav-item active"><a href="./HomePage.jsp"><i class="fas fa-home"></i> Home</a></li>
+                    <li class="nav-item"><a href="./AboutUs.jsp"><i class="fas fa-list"></i> About Us</a></li>
+                    
+                    <li class="nav-item"><a href="./AdminAccountE.jsp"><i class="fas fa-question"></i> FAQ</a></li>
+                    <li class="nav-item"><a href="./Contact.jsp"><i class="fas fa-book"></i> Contact Us</a></li>
+                    
+                </ul>
+            </nav>
+            
+            <div class="user-actions">
+                <div class="search-box">
+                    <input type="text" placeholder="Search...">
+                    <button type="submit"><i class="fas fa-search"></i></button>
+                </div>
+                <div class="notifications">
+                    <i class="fas fa-bell"></i>
+                    <span class="notification-badge">3</span>
+                </div>
+                <div class="auth-buttons flex space-x-4">
+                    <a href="./LoginE.jsp" class="px-4 py-2 rounded-md border border-blue-500 text-blue-500 hover:bg-blue-50 transition-colors">
+                        Login
+                    </a>
+                    <a href="./insert.jsp" class="px-4 py-2 rounded-md bg-blue-500 text-white hover:bg-blue-600 transition-colors">
+                        Register
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    
+
+    <script>
+        // Simple toggle for mobile menu
+        document.querySelector('.mobile-menu-btn').addEventListener('click', function() {
+            document.querySelector('.main-nav').classList.toggle('show');
+        });
+    </script>
+
+
+
+</body>
+</html>
